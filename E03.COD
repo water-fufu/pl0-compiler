@@ -1,0 +1,29 @@
+=== COMPILE PL0 ===
+  0 PROGRAM TEST; 
+  0 VAR A, B, C, D; 
+  1  
+  1 FUNCTION Add; 
+***           ^8
+***            ^19
+  1 JMP 0 2
+  2 INI 0 3
+  3 OPR 0 0
+  4 BEGIN 
+  5     RETURN 10 + 20; 
+ 10 END; 
+***    ^8
+ 11  
+ 11 FUNCTION GetValue; 
+  0 JMP 0 4
+  1 JMP 0 2
+  2 INI 0 3
+  3 OPR 0 0
+  4 INI 0 7
+  5 LIT 0 10
+  6 LIT 0 20
+  7 OPR 0 2
+  8 OPR 0 17
+  9 OPR 0 0
+ 10 OPR 0 0
+***        ^9
+ERROR IN PL/0 PROGRAM

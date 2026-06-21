@@ -1,0 +1,18 @@
+PROGRAM TEST;
+VAR A, B, C;
+BEGIN
+    A := 5; B := 10;
+    C := A + B;
+    WRITE(C);
+    A *= 2;
+    WRITE(A);
+    B /= 2;
+    WRITE(B);
+    IF A <> B THEN WRITE(1) ELSE WRITE(0);
+    C := A & 3;
+    WRITE(C);
+    C := A | 1;
+    WRITE(C);
+    C := !0;
+    WRITE(C)
+END.

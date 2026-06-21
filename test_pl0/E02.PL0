@@ -1,0 +1,8 @@
+PROGRAM TEST;
+VAR A, B;
+BEGIN
+    A := 5;
+    B := A++;
+    WRITE(B);
+    WRITE(A)
+END.

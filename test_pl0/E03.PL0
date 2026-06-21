@@ -1,0 +1,7 @@
+PROGRAM TEST;
+VAR A, B;
+BEGIN
+    A := 10; B := 5;
+    IF A > B THEN WRITE(1) ELSE WRITE(0);
+    IF A < B THEN WRITE(3) ELSE WRITE(2)
+END.
